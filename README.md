@@ -10,9 +10,9 @@ Full-stack software engineer from Belgium. Co-founder and lead engineer at [Real
 | **Realis Studio website** | The studio's site in English, French and Dutch: static pages on Cloudflare's edge, a tested Worker for the contact form and redirects | HTML, CSS, JavaScript, TypeScript, Cloudflare Workers | [realis-studio-site](https://github.com/NavisArchives/realis-studio-site) |
 | **Recall** ([recall.family](https://recall.family)) | A memory archive for people living with dementia: a card on a reader opens a channel of family photographs on the TV | React, TypeScript, Express, Supabase | [recall-app](https://github.com/NavisArchives/recall-app) |
 | **Vidimus** | Review desk for translated regulatory text: automated checks and reviewers' findings become one card per block, and a person signs each off | Python, JavaScript, PDF.js, LanguageTool | [vidimus-app](https://github.com/NavisArchives/vidimus-app) |
-| **Headquarters** | The web app that runs the studio: leads, outreach, projects, invoicing, and an assistant that proposes changes for a person to approve | Cloudflare Workers, D1, TypeScript, Vitest, Playwright | private |
+| **Headquarters** | The web app that runs the studio: leads, outreach, projects, invoicing, and an assistant that proposes changes for a person to approve | Cloudflare Workers, D1, JavaScript, Vitest, Playwright | [headquarters-demo](https://github.com/NavisArchives/headquarters-demo) |
 
-Headquarters is on its way. I'm glad to walk through any of these projects.
+I'm glad to walk through any of these projects.
 
 ## How I work
 
