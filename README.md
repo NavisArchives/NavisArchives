@@ -4,6 +4,8 @@ Full-stack software engineer from Belgium. Co-founder and lead engineer at [Real
 
 ## What I build
 
+My production and client repositories are private, to protect client and user data: together they hold over 2,700 commits since August 2026. The repositories below are public showcases of that work, with demo data where needed.
+
 | Project | What it is | Stack | Code |
 |---|---|---|---|
 | **Captured by Andy** | Desktop and web app for a large photo and video library: culling by voice, searchable transcripts, an assistant with a closed set of tools and a hard spending ceiling | Tauri, Rust, React, TypeScript, SQLite, Supabase | [captured-by-andy-app](https://github.com/NavisArchives/captured-by-andy-app) |
