@@ -1,6 +1,6 @@
 # Andy Huizenga
 
-Independent full-stack software engineer from Belgium. Since 2023 I've worked freelance under the name [Realis Studio](https://realisstudio.com), building websites, web apps, client portals and internal tools for medical practices, architects and other professional firms, and products of my own.
+Independent full-stack software engineer from Belgium. Since 2022 I've worked freelance under the name [Realis Studio](https://realisstudio.com), building websites, web apps, client portals and internal tools for medical practices, architects and other professional firms, and products of my own.
 
 ## What I build
 
