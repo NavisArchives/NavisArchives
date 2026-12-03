@@ -1,6 +1,6 @@
 # Andy Huizenga
 
-Full-stack software engineer from Belgium. Co-founder and lead engineer at [Realis Studio](https://realisstudio.com), where I build web applications, client portals and internal tools with integrated AI agents for medical practices, architects and other professional firms.
+Independent full-stack software engineer from Belgium. Since 2023 I've worked freelance under the name [Realis Studio](https://realisstudio.com), building websites, web apps, client portals and internal tools for medical practices, architects and other professional firms, and products of my own.
 
 ## What I build
 
