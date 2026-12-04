@@ -4,7 +4,9 @@ Independent full-stack software engineer from Belgium. Since 2022 I've worked fr
 
 ## What I build
 
-My production and client repositories are private, to protect client and user data: together they hold over 2,700 commits since August 2026. The repositories below are public showcases of that work, with demo data where needed.
+This profile shows the products I designed and built on my own in 2026. Client work from earlier years belongs to those clients and is not published here.
+
+The production code of these products is kept private to protect client and user data: over 2,700 commits since August 2026. Each repository below is a public copy of one of them, with demo data where needed.
 
 | Project | What it is | Stack | Code |
 |---|---|---|---|
